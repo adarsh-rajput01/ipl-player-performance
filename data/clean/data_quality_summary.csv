@@ -1,0 +1,14 @@
+metric,value
+Raw match rows,1095
+Duplicate match IDs removed,0
+Clean match rows,1095
+Missing city values before imputation,51
+Missing city values after imputation,0
+Distinct canonical teams,15
+Distinct players,732
+Raw delivery rows,260920
+Duplicate raw delivery rows,0
+Invalid/missing ball-over rows dropped,0
+Super Over deliveries flagged (inning > 2),161
+Clean delivery rows,260920
+Total regular-innings runs (source reconciliation),347470
